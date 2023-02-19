@@ -1,0 +1,41 @@
+# Introduction to Dart
+## `Introduction to Dart`
+ข้อดีของ ภาษา `Dart` 3 อย่าง
+1. เป็นภาษาที่ซัพพอร์ตโดย google
+   - google ก็ใช้ `dart` ใน backend อยู่แล้วก่อนหน้านี้ แล้วก็ได้นำ `dart` มาใช้ในโลก  flutter ด้วยเช่นกัน
+2. `dart` เป็นภาษาที่ฟรี และ open source
+   - หมายความว่าทุกคนสามารถนำ `dart` มาใช้ได้และสามารถ contribute(มีส่วนช่วย)เพื่อช่วยให้ตัวภาษามีความแข็งแรงมากยิ่งขึ้น
+3. `dart` เป็นภาษาที่เร็วบนทุกแพลตฟอร์ม
+   - เช่น mobile,web,backend
+***
+## `Basic Dart Program`
+<img width="600" alt="image" src="https://user-images.githubusercontent.com/47868032/219943055-cee68932-1c0f-46f0-a79a-bc375279250c.png">
+
+เขียนภาษา `dart` บน web dartpad.dav ได้
+
+<img width="600" alt="image" src="https://user-images.githubusercontent.com/47868032/219943190-4704fb54-81cb-440a-968e-2013932bc966.png">
+
+***
+
+## `Built-in Types in Dart`
+ตัวแปรประเภทต่างๆที่มีในภาษา dart
+1. Numbers ตัวเลข
+2. Strings ตัวอักษร 
+3. Booleans ค่าตรรกะ True,false
+4. Lists เก็บเป็นรูปแบบ collection ต่างๆ
+5. Set (math set) เหมือนตัวคณิตศาสตร์ 
+6. Map (key-value) 
+***
+## `Type - Number(ตัวเลข)`
+ในโลกข้อ `dart`  ตัวเลขแบ่งเป็น 2 ประเภท คือ 
+1. เลขที่เป็นจำนวนเต็ม `integer` 
+2. เลขที่เป็นทศนิยม `double(floating point)`
+<img width="283" alt="image" src="https://user-images.githubusercontent.com/47868032/219944204-022d3319-9513-4365-90de-7aa0e8828524.png">
+
+ใน dart ถ้าไม่รู้ว่าจะใช้ int หรือ double ใช้เป็น `Num(dynamic)` แทนก็ได้ `Num` เป็นได้ทั้ง `int` และ `double`
+ 
+
+
+
+
+
