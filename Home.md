@@ -33,6 +33,23 @@
 <img width="283" alt="image" src="https://user-images.githubusercontent.com/47868032/219944204-022d3319-9513-4365-90de-7aa0e8828524.png">
 
 ใน dart ถ้าไม่รู้ว่าจะใช้ int หรือ double ใช้เป็น `Num(dynamic)` แทนก็ได้ `Num` เป็นได้ทั้ง `int` และ `double`
+***
+## `Type - Strings`
+String เป็นพวกค่าตัวอักษรต่างๆที่เราเก็บในตัวแปร การสร้าง string ใน dart สามารถสร้างได้หลายวิธี ใช้ `single quotes(')` หรือ `double quotes(")` ก็ได้
+<img width="490" alt="image" src="https://user-images.githubusercontent.com/47868032/219944764-5dedbe09-9f07-4ffc-a148-2510c21cf1bd.png">
+
+`String Concatenation`
+
+<img width="916" alt="image" src="https://user-images.githubusercontent.com/47868032/219945033-c53d9d94-f92c-4374-a52a-48793f43962f.png">
+
+`Multi-line String`
+
+<img width="865" alt="image" src="https://user-images.githubusercontent.com/47868032/219945004-9574f89b-96b9-4e59-b72b-5810acd575a7.png">
+
+
+
+
+
  
 
 
