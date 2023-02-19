@@ -59,6 +59,42 @@ String เป็นพวกค่าตัวอักษรต่างๆท�
 
 ***
 ## `Type - Lists`
+`List construction(การสร้าง List)`
+
+<img width="297" alt="image" src="https://user-images.githubusercontent.com/47868032/219962390-66b16bfe-4320-49ca-904b-d462803f3354.png">
+
+`List concatenation(การต่อ List)`
+
+<img width="307" alt="image" src="https://user-images.githubusercontent.com/47868032/219962505-ee62c6b9-efa5-48cb-bf42-67a6303093c4.png">
+
+`Collection if`
+
+<img width="480" alt="image" src="https://user-images.githubusercontent.com/47868032/219962725-8392243d-8f4a-44c0-bb8e-cce38c2f3a51.png">
+
+`Collection for`
+
+<img width="499" alt="image" src="https://user-images.githubusercontent.com/47868032/219962931-a97e7c78-4811-43bf-9481-7a2fc40db37f.png">
+
+***
+## `Type - Set`
+`Set construction(การสร้าง Set)`
+
+<img width="452" alt="image" src="https://user-images.githubusercontent.com/47868032/219963339-507eefc4-29c9-4b5a-b2bf-4ef69e4fcb60.png">
+
+`Set operation`
+
+<img width="258" alt="image" src="https://user-images.githubusercontent.com/47868032/219963614-dee22945-3faa-4bc5-9cbd-93128d35a782.png">
+<img width="402" alt="image" src="https://user-images.githubusercontent.com/47868032/219963923-c82fbb05-2985-49de-91ad-a9dded78c2ec.png">
+
+
+
+
+
+
+
+
+
+
 
 
 
