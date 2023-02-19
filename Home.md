@@ -50,6 +50,15 @@ String เป็นพวกค่าตัวอักษรต่างๆท�
 
 <img width="379" alt="image" src="https://user-images.githubusercontent.com/47868032/219945320-548575bf-ba07-4f30-bcc1-5fdd3c801d46.png">
 
+***
+
+## `Type - Booleans`
+`Booleans` จะมีค่า `True` หรือ `False` Syntax ของ `Dart` ที่ไว้สร้าง `Booleans` คือ `bool`
+
+<img width="328" alt="image" src="https://user-images.githubusercontent.com/47868032/219949800-bfaef701-9a17-4350-9666-ac2c122eebe0.png">
+
+***
+## `Type - Lists`
 
 
 
