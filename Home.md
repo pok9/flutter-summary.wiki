@@ -106,6 +106,9 @@ String เป็นพวกค่าตัวอักษรต่างๆท�
 
 <img width="429" alt="image" src="https://user-images.githubusercontent.com/47868032/220028532-977d8750-bc5a-4b09-8c71-81168849f054.png">
 
+***
+
+
 
 
 
