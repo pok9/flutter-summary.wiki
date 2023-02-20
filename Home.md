@@ -86,6 +86,26 @@ String เป็นพวกค่าตัวอักษรต่างๆท�
 <img width="258" alt="image" src="https://user-images.githubusercontent.com/47868032/219963614-dee22945-3faa-4bc5-9cbd-93128d35a782.png">
 <img width="402" alt="image" src="https://user-images.githubusercontent.com/47868032/219963923-c82fbb05-2985-49de-91ad-a9dded78c2ec.png">
 
+***
+## `Type - Maps`
+`Key-Valure data structure`
+
+`Map construction(การสร้าง Map)`
+
+`สร้าง map ได้ 2 วิธี`
+
+`วิธีที่ 1`
+
+<img width="400" alt="image" src="https://user-images.githubusercontent.com/47868032/220026333-f5b9d505-2b8d-4bbf-845a-86ba13ae69f1.png">
+
+`วิธีที่ 2`
+
+<img width="400" alt="image" src="https://user-images.githubusercontent.com/47868032/220026690-44531cac-3f2b-4742-a6f5-e12cfc4a3d9e.png">
+
+`Map operation`
+
+<img width="429" alt="image" src="https://user-images.githubusercontent.com/47868032/220028532-977d8750-bc5a-4b09-8c71-81168849f054.png">
+
 
 
 
