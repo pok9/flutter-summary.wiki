@@ -36,6 +36,7 @@
 ***
 ## `Type - Strings`
 String เป็นพวกค่าตัวอักษรต่างๆที่เราเก็บในตัวแปร การสร้าง string ใน dart สามารถสร้างได้หลายวิธี ใช้ `single quotes(')` หรือ `double quotes(")` ก็ได้
+
 <img width="490" alt="image" src="https://user-images.githubusercontent.com/47868032/219944764-5dedbe09-9f07-4ffc-a148-2510c21cf1bd.png">
 
 `String Concatenation(ต่อ string)`
