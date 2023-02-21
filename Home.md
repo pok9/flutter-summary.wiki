@@ -108,6 +108,28 @@ String เป็นพวกค่าตัวอักษรต่างๆท�
 <img width="429" alt="image" src="https://user-images.githubusercontent.com/47868032/220028532-977d8750-bc5a-4b09-8c71-81168849f054.png">
 
 ***
+## `Dart Variables`
+ใน dart สร้าง variable ได้ 2 แบบ คือ 1.แบบระบุ type 2.ไม่ระบุ type
+
+<img width="400" alt="image" src="https://user-images.githubusercontent.com/47868032/220263665-f18b735a-8f7e-4464-b2ca-369f8cf0cd01.png">
+
+`Default value`
+
+<img width="446" alt="image" src="https://user-images.githubusercontent.com/47868032/220264351-45cb1b32-7a8c-4724-a205-8dbacc801b73.png">
+
+`Nullable`
+สร้างตัวแปรที่ไม่มีค่าเริ่มต้น แบบให้โค้ดรันได้
+
+<img width="300" alt="image" src="https://user-images.githubusercontent.com/47868032/220265032-3e6ed6ff-ccca-48a1-9b4e-8a76b54b5bb7.png">
+
+`Late Variables`
+
+ถ้าไม่อยากใช้ Nullable เพราะตัวแปรของเราจะการมีแอดค่าในอนาคต แค่ตัวที่สร้างยังไม่มีค่า ให้ใช้ keyword `late`
+
+<img width="500" alt="image" src="https://user-images.githubusercontent.com/47868032/220266313-caa15a59-8b96-40f5-8f5b-479dc196b28d.png">
+
+
+
 
 
 
