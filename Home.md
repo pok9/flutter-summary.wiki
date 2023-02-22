@@ -147,6 +147,25 @@ String เป็นพวกค่าตัวอักษรต่างๆท�
 
 <img width="400" alt="image" src="https://user-images.githubusercontent.com/47868032/220539457-e6ab6815-aae3-4c82-a725-a8db98d393b7.png">
 
+***
+
+## `Dart Functions`
+
+<img width="496" alt="image" src="https://user-images.githubusercontent.com/47868032/220634758-0b8d15e1-4c2a-424a-b03a-8a7d20a75ca4.png">
+
+`main() function`
+
+main() เป็น function พื้นฐานของ dart ที่จะถูก run เป็นอย่างแรกใน dart appication
+
+<img width="300" alt="image" src="https://user-images.githubusercontent.com/47868032/220635819-e14b1e35-9043-4ac2-8d2b-b89c9d6cfa9f.png">
+
+
+
+
+
+
+
+
 
 
 
