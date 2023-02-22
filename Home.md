@@ -128,6 +128,29 @@ String เป็นพวกค่าตัวอักษรต่างๆท�
 
 <img width="500" alt="image" src="https://user-images.githubusercontent.com/47868032/220266313-caa15a59-8b96-40f5-8f5b-479dc196b28d.png">
 
+***
+## `Constant Variables`
+`constant Variables` ใน dart มีอยู่ 2 keyword คือ `1.Final` `2.Const`
+
+`Compile Error`
+
+<img width="400" alt="image" src="https://user-images.githubusercontent.com/47868032/220536598-a52c317d-2ba0-4a35-8eb9-f2998f6691ec.png">
+
+`ความแตกต่าง Final กับ Const`
+
+`Final` จะไม่สามารถเปลี่ยนแปลงได้ค่าได้ตอน runtime 
+
+`Const` จะไม่สามารถเปลี่ยนแปลงได้ตั้งแต่ตอน Compile เลย
+
+`Final = runtime`
+`Const = compile-time`
+
+<img width="400" alt="image" src="https://user-images.githubusercontent.com/47868032/220539457-e6ab6815-aae3-4c82-a725-a8db98d393b7.png">
+
+
+
+
+
 
 
 
