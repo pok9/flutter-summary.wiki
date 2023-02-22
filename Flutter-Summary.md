@@ -155,7 +155,7 @@ String เป็นพวกค่าตัวอักษรต่างๆท�
 
 `main() function`
 
-main() เป็น function พื้นฐานของ dart ที่จะถูก run เป็นอย่างแรกใน dart appication
+main() เป็น function พื้นฐานของ dart ที่จะถูก run เป็นอย่างแรกใน dart application
 
 <img width="300" alt="image" src="https://user-images.githubusercontent.com/47868032/220635819-e14b1e35-9043-4ac2-8d2b-b89c9d6cfa9f.png">
 
