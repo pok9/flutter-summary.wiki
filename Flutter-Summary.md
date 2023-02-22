@@ -151,13 +151,30 @@ String เป็นพวกค่าตัวอักษรต่างๆท�
 
 ## `Dart Functions`
 
-<img width="496" alt="image" src="https://user-images.githubusercontent.com/47868032/220634758-0b8d15e1-4c2a-424a-b03a-8a7d20a75ca4.png">
+<img width="500" alt="image" src="https://user-images.githubusercontent.com/47868032/220641792-ad720705-bd6d-487a-9a79-6fbb7c266df2.png">
 
 `main() function`
 
 main() เป็น function พื้นฐานของ dart ที่จะถูก run เป็นอย่างแรกใน dart appication
 
 <img width="300" alt="image" src="https://user-images.githubusercontent.com/47868032/220635819-e14b1e35-9043-4ac2-8d2b-b89c9d6cfa9f.png">
+
+`Anonymous functions`
+
+Anonymous function หรือฟังก์ชันไม่มีชื่อ คือฟังก์ชันที่ถูกสร้างขึ้นโดยไม่ต้องตั้งชื่อฟังก์ชัน และมักถูกใช้ในการส่งเป็น arguments หรือเป็น callback ให้กับฟังก์ชันอื่นๆ
+
+ในตัวอย่าง anonymous function คือ (item) { print(item); } ที่ถูกใช้เป็น callback ให้กับฟังก์ชัน forEach() ของ list.
+
+<img width="450" alt="image" src="https://user-images.githubusercontent.com/47868032/220639329-f2fad19e-9b97-4eb2-a022-1d90375bfcc4.png">
+
+`Function as a parameter`
+
+function ที่ pass parameter ให้กับคนอื่นอีกทีนึง
+
+<img width="450" alt="image" src="https://user-images.githubusercontent.com/47868032/220643664-a684e4e5-2b5c-40be-9475-df4c14b16e4b.png">
+
+
+
 
 
 
