@@ -179,7 +179,7 @@ function ที่ pass parameter ให้กับคนอื่นอีก�
 
 `Unary operators`
 
-Operator ที่มีข้างเดียว
+> Operator ที่มีข้างเดียว
 
 <img width="284" alt="image" src="https://user-images.githubusercontent.com/47868032/220936463-5f00106e-312d-405d-9252-f72629a585af.png">
 
@@ -198,6 +198,9 @@ Operator ที่มีข้างเดียว
 > `thisIsTrue ? thenThis : orThat`
 
 > <img width="300" alt="image" src="https://user-images.githubusercontent.com/47868032/220938986-81917d34-9c5a-48a1-8c3d-6137792605d4.png">
+
+***
+
 
 
 
