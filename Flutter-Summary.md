@@ -185,7 +185,7 @@ function ที่ pass parameter ให้กับคนอื่นอีก�
 
 `Arithmetic operators(เครื่องหมายทางคณิตศาสตร์)`
 
-> `+ (plus) บวก` `- (minus) ลบ` `* multiply คูณ` `/ (divide) หาร` `% (modulo) การหารเอาเศษ` `~/ (integer division) หารปัดเศษ`
+> `+ (plus) บวก` `- (minus) ลบ` `* (multiply) คูณ` `/ (divide) หาร` `% (modulo) การหารเอาเศษ` `~/ (integer division) หารปัดเศษ`
 
    
 `Logocal operators`
