@@ -173,6 +173,15 @@ function ที่ pass parameter ให้กับคนอื่นอีก�
 
 <img width="450" alt="image" src="https://user-images.githubusercontent.com/47868032/220643664-a684e4e5-2b5c-40be-9475-df4c14b16e4b.png">
 
+***
+
+## `Dart Operators`
+
+`Unary operators`
+
+Operator ที่มีข้างเดียว
+
+
 
 
 
