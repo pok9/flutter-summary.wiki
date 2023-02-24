@@ -201,6 +201,15 @@ function ที่ pass parameter ให้กับคนอื่นอีก�
 
 ***
 
+## `Control Flow`
+
+`if-else`
+
+<img width="200" alt="image" src="https://user-images.githubusercontent.com/47868032/221198881-a73011c1-54af-49b9-b3cf-cd9329c97894.png">
+
+
+
+
 
 
 
