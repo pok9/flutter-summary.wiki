@@ -237,6 +237,19 @@ function ที่ pass parameter ให้กับคนอื่นอีก�
 
 `Every object is an instance of a class` อ็อปเจคทุกอย่างที่อยู่ใน`dart`มาจาก`class`ทั้งหมด *เพราะ`dart`มีคอนเซ็ป`oop`ค่อนข้างครอบคลุมมาก
 
+`Variable operator(ตัวดำเนินการตัวแปร)`
+
+ตัวแปรใน`dart`ไม่ว่าจะเป็น`type`อะไรก็ตามถือว่าเป็น`class`หมดเลย
+
+<img width="300" alt="image" src="https://user-images.githubusercontent.com/47868032/221216055-e780071a-d98f-40ca-b911-67ac560ae3b0.png">
+
+`Class construction`
+
+`Object`ใน`dart`สามารถสร้างได้หลายวิธีเช่น
+
+<img width="300"  alt="image" src="https://user-images.githubusercontent.com/47868032/221225907-f21958f7-7bfb-4f87-87da-71c852f071d4.png">
+<img width="300"  alt="image" src="https://user-images.githubusercontent.com/47868032/221226744-d1e6cf12-c8f3-426d-94a7-53b20a9a0a44.png">
+
 
 
 
