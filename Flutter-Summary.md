@@ -229,6 +229,15 @@ function ที่ pass parameter ให้กับคนอื่นอีก�
 
 `Data`
 
+<img width="300" alt="image" src="https://user-images.githubusercontent.com/47868032/221212418-dcce2c30-997b-49ee-9de0-92e78126a077.png">
+
+`Functions`
+
+<img width="300" alt="image" src="https://user-images.githubusercontent.com/47868032/221213625-53ec370b-737c-488d-8664-046faa02dc88.png">
+
+`Every object is an instance of a class` อ็อปเจคทุกอย่างที่อยู่ใน`dart`มาจาก`class`ทั้งหมด *เพราะ`dart`มีคอนเซ็ป`oop`ค่อนข้างครอบคลุมมาก
+
+
 
 
 
