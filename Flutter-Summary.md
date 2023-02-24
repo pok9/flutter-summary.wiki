@@ -207,6 +207,25 @@ function ที่ pass parameter ให้กับคนอื่นอีก�
 
 <img width="200" alt="image" src="https://user-images.githubusercontent.com/47868032/221198881-a73011c1-54af-49b9-b3cf-cd9329c97894.png">
 
+`For Loops`
+
+<img width="300" alt="image" src="https://user-images.githubusercontent.com/47868032/221199611-23851262-df05-49fe-b299-3c15bad0c9c5.png">
+
+`While Loops`
+
+<img width="300" alt="image" src="https://user-images.githubusercontent.com/47868032/221200093-d6514231-c5e5-4d89-8689-4e46325c1bb8.png">
+
+`Do-While Loops`
+
+<img width="300" alt="image" src="https://user-images.githubusercontent.com/47868032/221203784-fcea89dc-4787-49d8-9798-1581f95f3576.png">
+
+`Switch & Case`
+
+<img width="300" alt="image" src="https://user-images.githubusercontent.com/47868032/221205248-89d28ea4-7de6-4498-b643-17775cb2dd0e.png">
+
+
+
+
 
 
 
