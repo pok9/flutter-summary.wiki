@@ -223,6 +223,17 @@ function ที่ pass parameter ให้กับคนอื่นอีก�
 
 <img width="300" alt="image" src="https://user-images.githubusercontent.com/47868032/221205248-89d28ea4-7de6-4498-b643-17775cb2dd0e.png">
 
+***
+
+## `Dart Classes`
+
+`Data`
+
+
+
+
+
+
 
 
 
