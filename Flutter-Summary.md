@@ -9,7 +9,12 @@
    - เช่น mobile,web,backend
 ***
 ## `Basic Dart Program`
-<img width="600" alt="image" src="https://user-images.githubusercontent.com/47868032/219943055-cee68932-1c0f-46f0-a79a-bc375279250c.png">
+
+`Dart sample` 
+
+`Dart is similar to modern world language, friendly for all developers` Dart เป็นภาษาที่คล้ายกับภาษาในโลกสมัยใหม่ และเป็นมิตรต่อนักพัฒนาทุกคน
+
+<img width="499" alt="image" src="https://user-images.githubusercontent.com/47868032/221341915-70c75299-9482-4894-a875-08c1c6e223aa.png">
 
 เขียนภาษา `dart` บน web dartpad.dav ได้ https://dartpad.dev
 
