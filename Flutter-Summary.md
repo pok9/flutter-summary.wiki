@@ -291,7 +291,7 @@ function ที่ pass parameter ให้กับคนอื่นอีก�
 
 `Native Performance`
 
-`flutter applicaiton` จะถูก `complied` ให้เป็น `native code` และเอาไป run บนแพลตฟอร์มแแต่ละอัน แปลว่าไม่ว่า`code` flutter จะ`run`อยู่บน`ios`,`android`,`desktop` ก็สามารถได้ `performance` ที่เทียบเท่าก็`applicaiton`ที่เขียนด้วยตัว`Native code`
+`flutter applicaiton` จะถูก `complied` ให้เป็น `native code` และเอาไป run บนแพลตฟอร์มแแต่ละอัน แปลว่าไม่ว่า`code` flutter จะ`run`อยู่บน`ios`,`android`,`desktop` ก็สามารถได้ `performance` ที่เทียบเท่าก็`applicaiton`ที่เขียนด้วยตัว`native code`
 
 
 
