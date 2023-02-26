@@ -311,7 +311,7 @@ function ที่ pass parameter ให้กับคนอื่นอีก�
 
 <img width="500" alt="image" src="https://user-images.githubusercontent.com/47868032/221401496-47112c93-cdfe-4768-87cb-25b77a690657.png">
 
-หลักๆ`dev flutter` จะ `focus` แค่ส่วน`Franework`ที่เขียนด้วยภาษา`dart` ข้างในก็จะประกอบไปด้วย`widgets`ต่างๆ หรือว่าการใช้งาน`Animation`การ`Pain`การ`Press`การ`Render`
+หลักๆ`dev flutter` จะ `focus` แค่ส่วน`Franework`ที่เขียนด้วยภาษา`dart` ข้างในก็จะประกอบไปด้วย`widgets`ต่างๆ หรือว่าการใช้งาน`Animation`การ`Paint`การ`Press`การ`Render`
 
 `Flutter App`
 
