@@ -256,6 +256,40 @@ function ที่ pass parameter ให้กับคนอื่นอีก�
 <img width="300"  alt="image" src="https://user-images.githubusercontent.com/47868032/221226744-d1e6cf12-c8f3-426d-94a7-53b20a9a0a44.png">
 
 
+***
+
+# Introduction to Dart
+## `Introduction to Dart`
+
+ทำความรู้จักกับ`flutter` ว่า framework flutter คืออะไร โครงสร้างหน้าต่างเป็นยังไง แล้วทำไมนักพัฒนาถึงเลือกใช้ flutter ทำ application 
+
+***
+
+## `Flutter Advantages(ข้อดีของ Flutter)`
+
+`About This Section`
+1. Introduction to Flutter
+2. Flutter Architecture
+   - Framework Structure
+3. Anatomy of Flutter Application
+   - Application Structure
+4. Flutter's Development Tools
+
+`Flutter`
+1. `flutter`เป็น UI Toolkit ที่สร้างและพัฒนาโดย google
+2. `flutter`เป็น framework ที่ใช้ภาษา dart เอาภาษา dart มาเขียนโค้ด ui จะกายเป็นตัว framework flutter
+3. ตัว Application ที่เขียนด้วย `flutter` จะถูก complied ให้เป็น native code *Application จะได้ความสามารถเทียบเท่ากับตัว Application ที่พัฒนาด้วย code native
+
+`Fast Development`
+1. `flutter`รอบรับการเขียนด้วย`ide`หรือ`code editor`หลายตัว เช่น `VS Code`,`Android Studio`
+2. `flutter`มีความสามารถ`Hot Reload`เมื่อไหร่ที่แก้ไข`code`แล้วกด`save` codeที่เราเห็นมันถูกส่งไปที่`application`ทันที โดยที่ไม่ต้อง compliy app ใหม่
+3. `flutter`รอบรับ`Hot Restart`เมื่อไหร่ที่เราใช้`application`ไปถึงระยังนึง ถ้าเราอยากล้างมันทั้งหมดไปจุดแรกเริ่มที่เราเขียน`app`เราก็สามารถกดปุ่ม`Hot restart`เพื่อให้ตัว`application`กลับไปอยู่`state`แรกเริ่มได้
+
+`Expressive Beautiful UIs`
+
+`flutter`เรียกได้ว่าเป็น`framework`ที่ช่วยให้สร้าง`ui`ได้อย่างสวยงาม เพราะว่า`flutter`มองว่าตัว`application`ก็เหมือนผ้าใบ1ผืน เราสามารถวาดจะเขียนอะไรลงไปผ้าใบก็ได้ หรือเราจะเอา `component` ต่างๆที่คนอื่นเขาทำไว้แล้วเอามาใช้ใน `application` ของเราก็เหมือนแค่เอามาแปะบนผ้าใบของเรา เราก็จะได้ `application` หน้าตาสวยงาม โดยที่เขียนโค้ด`ui`ค่อยข้างน้อย เพราะว่า `flitter` จัดการส่วนที่เหลือให้หมดแล้ว
+
+
 
 
 
