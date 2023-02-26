@@ -283,13 +283,14 @@ function ที่ pass parameter ให้กับคนอื่นอีก�
 `Fast Development`
 1. `flutter`รอบรับการเขียนด้วย`ide`หรือ`code editor`หลายตัว เช่น `VS Code`,`Android Studio`
 2. `flutter`มีความสามารถ`Hot Reload`เมื่อไหร่ที่แก้ไข`code`แล้วกด`save` codeที่เราเห็นมันถูกส่งไปที่`application`ทันที โดยที่ไม่ต้อง compliy app ใหม่
-3. `flutter`รอบรับ`Hot Restart`เมื่อไหร่ที่เราใช้`application`ไปถึงระยังนึง ถ้าเราอยากล้างมันทั้งหมดไปจุดแรกเริ่มที่เราเขียน`app`เราก็สามารถกดปุ่ม`Hot restart`เพื่อให้ตัว`application`กลับไปอยู่`state`แรกเริ่มได้
+3. `flutter`รอบรับ`Hot Restart`เมื่อไหร่ที่เราใช้`application`ไปถึงระยะนึง ถ้าเราอยากล้างมันทั้งหมดไปจุดแรกเริ่มที่เราเขียน`app`เราก็สามารถกดปุ่ม`Hot restart`เพื่อให้ตัว`application`กลับไปอยู่`state`แรกเริ่มได้
 
 `Expressive Beautiful UIs`
 
 `flutter`เรียกได้ว่าเป็น`framework`ที่ช่วยให้สร้าง`ui`ได้อย่างสวยงาม เพราะว่า`flutter`มองว่าตัว`application`ก็เหมือนผ้าใบ1ผืน เราสามารถวาดจะเขียนอะไรลงไปผ้าใบก็ได้ หรือเราจะเอา `component` ต่างๆที่คนอื่นเขาทำไว้แล้วเอามาใช้ใน `application` ของเราก็เหมือนแค่เอามาแปะบนผ้าใบของเรา เราก็จะได้ `application` หน้าตาสวยงาม โดยที่เขียนโค้ด`ui`ค่อยข้างน้อย เพราะว่า `flitter` จัดการส่วนที่เหลือให้หมดแล้ว
 
 `Native Performance`
+
 `flutter applicaiton` จะถูก `complied` ให้เป็น `native code` และเอาไป run บนแพลตฟอร์มแแต่ละอัน แปลว่าไม่ว่า`code` flutter จะ`run`อยู่บน`ios`,`android`,`desktop` ก็สามารถได้ `performance` ที่เทียบเท่าก็`applicaiton`ที่เขียนด้วยตัว`Native code`
 
 
