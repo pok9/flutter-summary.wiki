@@ -289,7 +289,8 @@ function ที่ pass parameter ให้กับคนอื่นอีก�
 
 `flutter`เรียกได้ว่าเป็น`framework`ที่ช่วยให้สร้าง`ui`ได้อย่างสวยงาม เพราะว่า`flutter`มองว่าตัว`application`ก็เหมือนผ้าใบ1ผืน เราสามารถวาดจะเขียนอะไรลงไปผ้าใบก็ได้ หรือเราจะเอา `component` ต่างๆที่คนอื่นเขาทำไว้แล้วเอามาใช้ใน `application` ของเราก็เหมือนแค่เอามาแปะบนผ้าใบของเรา เราก็จะได้ `application` หน้าตาสวยงาม โดยที่เขียนโค้ด`ui`ค่อยข้างน้อย เพราะว่า `flitter` จัดการส่วนที่เหลือให้หมดแล้ว
 
-
+`Native Performance`
+`flutter applicaiton` จะถูก `complied` ให้เป็น `native code` และเอาไป run บนแพลตฟอร์มแแต่ละอัน แปลว่าไม่ว่า`code` flutter จะ`run`อยู่บน`ios`,`android`,`desktop` ก็สามารถได้ `performance` ที่เทียบเท่าก็`applicaiton`ที่เขียนด้วยตัว`Native code`
 
 
 
