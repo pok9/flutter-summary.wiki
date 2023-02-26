@@ -293,6 +293,25 @@ function ที่ pass parameter ให้กับคนอื่นอีก�
 
 `flutter applicaiton` จะถูก `complied` ให้เป็น `native code` และเอาไป run บนแพลตฟอร์มแแต่ละอัน แปลว่าไม่ว่า`code` flutter จะ`run`อยู่บน`ios`,`android`,`desktop` ก็สามารถได้ `performance` ที่เทียบเท่าก็`applicaiton`ที่เขียนด้วยตัว`native code`
 
+***
+
+## `Flutter Architecture and Anatomy(โครงสร้างและส่วนประกอบของ Flutter)`
+
+`flutter framework` หลักๆประกอบไปด้วย 3ส่วน
+1. `Framework` ที่เขียนด้วยภาษา `dart`
+<img width="385" alt="image" src="https://user-images.githubusercontent.com/47868032/221401146-6a543072-b451-43dd-8cda-64e857b43af9.png">
+
+2. `Engine` ที่เขียนด้วย`C/C++` ที่ทำหน้าที่ในส่วนของการ`Render`ต่างๆ
+<img width="385" alt="image" src="https://user-images.githubusercontent.com/47868032/221401179-f47c5487-bafd-4bd0-9102-08a453084d42.png">
+
+3. `Embedder` จะลงลึกลงไป ถ้าสมมุติต้องการเชื่อมต่อกับแพลตฟอร์มต่างๆหรือว่าตัว`framework`เอง ต้องมีการพูดคุยกับ`CPU`หรือว่า`Thread`ต่างๆ ในส่วนนี้ก็จะเป็นในส่วนของ`Embedder`
+<img width="388" alt="image" src="https://user-images.githubusercontent.com/47868032/221401453-0757741c-0303-4958-be4d-3a1f03f65d63.png">
+
+`ประกอบ 3 ส่วนรวมกันก็จะเป็น`Flutter framework`ขึ้นมา 1อัน
+
+<img width="387" alt="image" src="https://user-images.githubusercontent.com/47868032/221401496-47112c93-cdfe-4768-87cb-25b77a690657.png">
+
+
 
 
 
