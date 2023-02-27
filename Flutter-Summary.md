@@ -331,7 +331,9 @@ function ที่ pass parameter ให้กับคนอื่นอีก�
 
 `กลุ่มที่2.` `IDE/Code Editor` ซึ่ง`flutter`รอบรับ`IDE`หลายอัน ก็จะมี`Android Studio`/`VS Code`/`Dartpad`/`Flutter Plugin`
 
+`Flutter SDK`
 
+เราสามารถติดตั้งได้ จาก`https://flutter.dev/` 
 
 
 
