@@ -326,8 +326,10 @@ function ที่ pass parameter ให้กับคนอื่นอีก�
 ## `Flutter Development Tools`
 
 เครื่องมือใช้พัฒนา`application flutter` หลักๆแบ่งออกเป็น 2 กลุ่ม
-กลุ่มที่1. 
 
+กลุ่มที่1. `SDK(software deverlopment kit)`เป็นชุดพื้นฐานที่เอามาสร้างแอป หลักๆก็จะมี `Flutter SDK`,`(iOS) Xcode`,`(Android) SDK`
+
+กลุ่มที่2. `IDE/Code Editor` ซึ่ง`flutter`รอบรับ`IDE`หลายอัน ก็จะมี`Android Studio`/`VS Code`/`Dartpad`/`Flutter Plugin`
 
 
 
