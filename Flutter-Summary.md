@@ -340,8 +340,21 @@ function ที่ pass parameter ให้กับคนอื่นอีก�
 # Widgets
 ## `Intro to Widgets`
 
+`About this section`
+1. `What is Widgets` วิตเจ็ตคืออะไร
+2. `Basic Widgets` วิดเจ็ตพื้นฐาน
+3. `Layout Widgets` วิดเจ็ตที่ใช้สำหรับจัดเรียงหรือจัดวางองค์ประกอบต่างๆ
+4. `Scrolling Widgets` วิดเจ็ตที่เกี่ยวกับการเลื่อน
 
 
+***
+
+## `What is Flutter Widget`
+
+`What are Widgets?(วิดเจ็ต คือ อะไร)`
+1. `widget`คือหน่วยที่เล็กที่สุดของตัว`ui component`แปลว่า ในระดับที่เล็กที่สุดที่เราสามารถเขียนโค้ดออกมาได้มันคือ`widget`
+2. `widget` สามารถประกอบกับ `widget` อันอื่นได้กลายเป็น `widget` ที่ใหญ่ขึ้น
+3. ใน `flutter` เกือบทุกอย่างเป็น `widget`
 
 
 
