@@ -398,13 +398,40 @@ function ที่ pass parameter ให้กับคนอื่นอีก�
 <img width="720" alt="image" src="https://user-images.githubusercontent.com/47868032/222440891-ea03dd10-a8cb-4964-9dfb-104847e54e61.png">
 
 ***
-## `How to Create Widget`
+## `Widget Examples`
+<img width="600" alt="image" src="https://user-images.githubusercontent.com/47868032/222450038-ef83bfbc-d614-4f15-88fa-09f6e65de826.png">
 
+***
+## `Basic Widgets`
+<img width="203" alt="image" src="https://user-images.githubusercontent.com/47868032/222450515-fe5383d2-7003-453e-a05d-260a934e8d22.png">
 
+`Text`
 
+![x](https://user-images.githubusercontent.com/47868032/222451249-bed7ffc4-ee3f-4822-b7f5-230d3e216f0b.png)
 
+`ElevatedButton`
 
+<img width="689" alt="image" src="https://user-images.githubusercontent.com/47868032/222451581-18657493-f661-4b7a-a236-ea3434157c77.png">
 
+`Icon`
+
+<img width="750" alt="image" src="https://user-images.githubusercontent.com/47868032/222452018-6b030180-8e51-489c-af81-e9df46107269.png">
+
+`Image`
+
+<img width="753" alt="image" src="https://user-images.githubusercontent.com/47868032/222452360-1d5091eb-211a-4abb-a489-eb34675cb4c4.png">
+
+`Row, Column`
+
+![x](https://user-images.githubusercontent.com/47868032/222452869-00dafe2d-67f8-448b-ab96-dd9e5cef20a7.png)
+
+`Container`
+
+<img width="746" alt="image" src="https://user-images.githubusercontent.com/47868032/222453017-4f6e7c92-f795-4ef8-8fd1-e3ce1486cdad.png">
+
+`AppBar`
+
+<img width="764" alt="image" src="https://user-images.githubusercontent.com/47868032/222453205-71e3e9f9-ae47-41f2-9c4e-3523532a8951.png">
 
 
 
