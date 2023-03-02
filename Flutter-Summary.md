@@ -393,6 +393,13 @@ function ที่ pass parameter ให้กับคนอื่นอีก�
 
 <img width="720" alt="image" src="https://user-images.githubusercontent.com/47868032/222344788-704a7838-fcde-4670-a86d-16244a849a13.png">
 
+`Breakdown`
+
+<img width="720" alt="image" src="https://user-images.githubusercontent.com/47868032/222440891-ea03dd10-a8cb-4964-9dfb-104847e54e61.png">
+
+***
+## `How to Create Widget`
+
 
 
 
