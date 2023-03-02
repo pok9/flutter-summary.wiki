@@ -386,6 +386,14 @@ function ที่ pass parameter ให้กับคนอื่นอีก�
 
 <img width="720" alt="image" src="https://user-images.githubusercontent.com/47868032/221875552-d1cb47b6-19d1-44cc-b577-2bda6af435b6.png">
 
+`How to Create a Widget`
+
+ใน`class`ของ`widget`ทุกๆอันใน`flutter`มันจะมี`function`หนึ่งชื่อว่า`function build`ซึ่ง`function build`จะ`return` `widget`ออกมาตาม`syntax` `function`ภาษา`dart`ก็คือ
+`return type`จะอยู่ด้านหน้าก็จะเป็น`Widget`ชื่อ`function`ชื่อว่า`build`ข้างในก็จะมี`BuildContext` ซึ่งทุกๆ`widget`ถ้าเราไปดู`code`ก็จะเห็นว่าทุก`widget`ต้องมี`function`นี้เสมอ เพราะว่า ตัว`class`นี้จะทำหน้าที่สร้างตัว`widget`ขึ้นมานั้นเอง เพราะฉนั้น`key word`ที่สำคัญที่เราต้องมองหาใน`widget`ของ`flutter`ก็คือตัว`function build` เพราะว่ามันคือส่วนที่บ่งบอกว่า`widget`เราหน้าตาเป็นยังไงหรือว่ามันจะทำอะไรได้บ้างนั้นเอง
+
+<img width="720" alt="image" src="https://user-images.githubusercontent.com/47868032/222344788-704a7838-fcde-4670-a86d-16244a849a13.png">
+
+
 
 
 
