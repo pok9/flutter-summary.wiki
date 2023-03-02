@@ -438,7 +438,7 @@ function ที่ pass parameter ให้กับคนอื่นอีก�
 ![x](https://user-images.githubusercontent.com/47868032/222454071-c66f2d6d-177f-4ba5-b20d-e36d809eb965.png)
 
 ***
-`Layout Widgets`
+## `Layout Widgets`
 
 `Layout Widgets`หรือ `widget`ที่เป็นกล่องที่เราสามารถใส่ลูกเข้าไปข้างในได้แล้วมันจะทำการจัดเรียงให้กับเรา ซึ่งจะแบ่งเป็น2กลุ่มย่อยเล็กๆคือ 
 1. `Single-child Layout Widgets` คือตัวกล่องที่สามารถใส่ลูกได้แค่1ตัว
