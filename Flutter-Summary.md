@@ -433,6 +433,10 @@ function ที่ pass parameter ให้กับคนอื่นอีก�
 
 <img width="764" alt="image" src="https://user-images.githubusercontent.com/47868032/222453205-71e3e9f9-ae47-41f2-9c4e-3523532a8951.png">
 
+`Scaffold`
+
+![x](https://user-images.githubusercontent.com/47868032/222454071-c66f2d6d-177f-4ba5-b20d-e36d809eb965.png)
+
 
 
 
